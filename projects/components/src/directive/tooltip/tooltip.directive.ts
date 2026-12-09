@@ -24,6 +24,10 @@ export class TooltipDirective extends DynamicContentBaseDirective implements OnD
   @Input() override verticalAlign: VerticalAlign = VerticalAlign.top;
   private _componentRect: any;
 
+  constructor() {
+    super();
+  }
+
   get _dynamicContent() {
     return this.tetaTooltip;
   }
